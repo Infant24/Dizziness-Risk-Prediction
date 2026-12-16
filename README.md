@@ -39,16 +39,16 @@ This project is an educational prototype and is not a validated medical device. 
 - Improve early warning and alert functionality.
 - Evaluate the system using real-world sensor data.
 
-  ## Application Screenshots
+## Application Screenshots
 
-### 1. Login & Signup
-![Login and Signup](screenshots/login-screen.png)
+### 1. Login Page
+![Login Screen](screenshots/login-screen.webp)
 
 ### 2. Dashboard Metrics
-![Dashboard Metrics](screenshots/dashboard-metrics.png)
+![Dashboard Metrics](screenshots/dashboard-metrics.webp)
 
 ### 3. Complete Dashboard
-![Dashboard Overview](screenshots/dashboard-overview.png)
+![Dashboard Overview](screenshots/dashboard-overview.webp)
 
 ### 4. Detailed Dashboard View
-![Zoomed Dashboard](screenshots/dashboard-zoomed.png)
+![Zoomed Dashboard](screenshots/dashboard-zoomed.webp)
