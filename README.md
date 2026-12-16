@@ -38,3 +38,17 @@ This project is an educational prototype and is not a validated medical device. 
 - Develop and validate a predictive risk assessment model.
 - Improve early warning and alert functionality.
 - Evaluate the system using real-world sensor data.
+
+  ## Application Screenshots
+
+### 1. Login & Signup
+![Login and Signup](screenshots/login-screen.png)
+
+### 2. Dashboard Metrics
+![Dashboard Metrics](screenshots/dashboard-metrics.png)
+
+### 3. Complete Dashboard
+![Dashboard Overview](screenshots/dashboard-overview.png)
+
+### 4. Detailed Dashboard View
+![Zoomed Dashboard](screenshots/dashboard-zoomed.png)
